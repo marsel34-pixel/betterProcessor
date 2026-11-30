@@ -1,5 +1,5 @@
-g++ oneginLib.cpp compiler.cpp compilerFunc.cpp
-a.exe myNewDOOM.txt
-g++ oneginLib.cpp funcForProcessor.cpp stackM.cpp processor.cpp draw.cpp
+g++ code\oneginLib.cpp code\compiler.cpp code\compilerFunc.cpp code\funcForProcessor.cpp code\stackM.cpp code\draw.cpp
+a.exe programs\myNewDoom.txt
+g++ code\oneginLib.cpp code\funcForProcessor.cpp code\stackM.cpp code\processor.cpp code\draw.cpp
 a.exe CodeBin.bin
 pause
